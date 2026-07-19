@@ -1,0 +1,7 @@
+agents:
+  isotope_geochemist:
+    model: qwen2.5:14b
+  geological_expert:
+    model: qwen2.5:14b
+  vak_reviewer:
+    model: qwen2.5:14b

@@ -1,0 +1,6 @@
+memory:
+  db_path: ./data/memory.db
+
+rag:
+  embedding_model: nomic-embed-text
+  chunk_size: 1000
